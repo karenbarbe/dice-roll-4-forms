@@ -8,6 +8,20 @@
   </head>
 
   <body>
-    <%= yield %>
+    <header>
+      <div class="container">
+        <nav>
+          <div>
+            <a href="/">
+              <strong>Home</strong>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container"><%= yield %></div>
+      </main>
   </body>
 </html>
